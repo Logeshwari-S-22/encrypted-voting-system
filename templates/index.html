@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Secure Voting System</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #1d2671, #c33764);
+            text-align: center;
+            color: white;
+        }
+
+        .container {
+            background: white;
+            color: black;
+            width: 400px;
+            margin: auto;
+            margin-top: 50px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+        }
+
+        input, button {
+            width: 90%;
+            padding: 10px;
+            margin: 8px;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+
+        button {
+            background: #1d2671;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🗳️ National Secure Voting System</h1>
+
+<div class="container">
+    <h2>Voter Details</h2>
+
+    <form action="/vote" method="post">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="text" name="father" placeholder="Father Name" required>
+        <input type="date" name="dob" required>
+
+        <h3>Select Candidate</h3>
+
+        <input type="radio" name="candidate" value="A" required> Candidate A<br>
+        <input type="radio" name="candidate" value="B"> Candidate B<br>
+        <input type="radio" name="candidate" value="C"> Candidate C<br><br>
+
+        <button type="submit">Submit Vote</button>
+    </form>
+</div>
+
+</body>
+</html>

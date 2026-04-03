@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #1e1e2f;
+            color: white;
+            text-align: center;
+        }
+
+        .box {
+            background: #2c2c3c;
+            padding: 30px;
+            width: 400px;
+            margin: auto;
+            border-radius: 10px;
+            margin-top: 50px;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: crimson;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Election Results</h2>
+
+    {% for candidate, count in results.items() %}
+        <p>{{ candidate }} : {{ count }}</p>
+    {% endfor %}
+<h3>🔍 Security Logs</h3>
+
+<div style="background:#000; color:#0f0; padding:10px; text-align:left;">
+    {% for log in logs %}
+        <p>{{ log }}</p>
+    {% endfor %}
+</div>
+    <br>
+    <a href="/logout"><button>Logout</button></a>
+</div>
+
+</body>
+</html>

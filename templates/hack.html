@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hacker Simulation</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: black;
+            color: #00ff00;
+            text-align: center;
+        }
+
+        .box {
+            width: 80%;
+            margin: auto;
+            margin-top: 30px;
+        }
+
+        button {
+            padding: 10px;
+            margin: 10px;
+            background: red;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        pre {
+            text-align: left;
+            background: #111;
+            padding: 10px;
+            overflow-x: scroll;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🕵️ Hacker Simulation Panel</h1>
+
+<div class="box">
+
+    <h3>📦 Stored Encrypted Votes</h3>
+    <pre>{{ votes }}</pre>
+
+    <a href="/tamper">
+        <button>💣 Tamper Data</button>
+    </a>
+
+    <a href="/results">
+        <button style="background:green;">🔍 Check Results</button>
+    </a>
+
+</div>
+
+</body>
+</html>
